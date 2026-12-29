@@ -1,0 +1,15 @@
+C:\Users\rafa\CSharp-Problem-Solving\bin\Debug\net10.0\CSharp-Problem-Solving.exe
+C:\Users\rafa\CSharp-Problem-Solving\bin\Debug\net10.0\CSharp-Problem-Solving.deps.json
+C:\Users\rafa\CSharp-Problem-Solving\bin\Debug\net10.0\CSharp-Problem-Solving.runtimeconfig.json
+C:\Users\rafa\CSharp-Problem-Solving\bin\Debug\net10.0\CSharp-Problem-Solving.dll
+C:\Users\rafa\CSharp-Problem-Solving\bin\Debug\net10.0\CSharp-Problem-Solving.pdb
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.AssemblyInfoInputs.cache
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.AssemblyInfo.cs
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.csproj.CoreCompileInputs.cache
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.sourcelink.json
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.dll
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\refint\CSharp-Problem-Solving.dll
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.pdb
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\CSharp-Problem-Solving.genruntimeconfig.cache
+C:\Users\rafa\CSharp-Problem-Solving\obj\Debug\net10.0\ref\CSharp-Problem-Solving.dll
