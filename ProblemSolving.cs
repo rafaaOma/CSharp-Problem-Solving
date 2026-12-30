@@ -22,7 +22,7 @@ public class ProblemSolving
         return maxProfit;
     }
 
-    // Day 1 - Best Time to Buy and Sell Stock
+    // Day 2 - Best Time to Buy and Sell Stock
     // Time Complexity: O(n), Space Complexity: O(1)
     public int MaxProfitshortmethod(int[] prices) //optimizing time complexity for counting difference price between different days and return max profit
     {
